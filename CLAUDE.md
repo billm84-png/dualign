@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Dualign** ("Dual + Align") is Bill Maggio's fractional executive advisory practice, with the tagline "Leadership in Balance." The business helps CEOs, founders, owners, and C-suite leaders align emotional intelligence (Heart) with analytical rigor (Head). This static marketing website features the Lead with Both leadership framework and an interactive Executive Alignment Risk Scan. The both is heart and head, and it also means people and performance. Heart and Head remain the framework's two dimensions (labels, scores, quadrant axes, and the 10 assessment questions).
+**Dualign** ("Dual + Align") is Bill Maggio's fractional executive advisory practice, with the tagline "Leadership in Balance." The business helps CEOs, founders, owners, and C-suite leaders align emotional intelligence (Heart) with analytical rigor (Head). This static marketing website features the Lead with Both leadership framework and an interactive Executive Alignment Risk Scan. It brings heart and head to the decisions leaders make about people and performance. Heart and Head remain the framework's two dimensions (labels, scores, quadrant axes, and the 10 assessment questions).
 
 **Domain**: dualign.io
 **Repository**: https://github.com/billm84-png/Dualign
