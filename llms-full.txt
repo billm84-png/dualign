@@ -48,9 +48,9 @@ Bill Maggio has spent more than 30 years building businesses and leading teams t
 
 ---
 
-## The Heart & Head Framework
+## The Lead with Both Framework
 
-The Heart & Head framework maps leadership effectiveness across two dimensions. It is the operating model behind every Dualign engagement.
+Lead with Both holds that leaders don't have to choose between people and performance. The both is heart and head, and the framework maps leadership effectiveness across those two dimensions. It is the operating model behind every Dualign engagement.
 
 ### Heart — Risk Management
 Trust is the operating system beneath every high-performing team. When people feel safe to speak candidly, problems surface early, talent stays engaged, and change strengthens culture rather than fractures it.
@@ -262,7 +262,7 @@ Bill Maggio publishes long-form essays on leadership, operating discipline, cult
 - Home: https://dualign.io/
 - About: https://dualign.io/about.html
 - Services: https://dualign.io/services.html
-- Heart & Head Framework: https://dualign.io/framework.html
+- Lead with Both Framework: https://dualign.io/framework.html
 - Executive Alignment Risk Scan: https://dualign.io/framework.html#assessment
 - Insights: https://dualign.io/insights.html
 - Contact: https://dualign.io/contact.html
