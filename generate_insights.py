@@ -293,7 +293,7 @@ def render_cards(items):
             f'                        <div class="insight-meta">{meta}</div>\n'
             f'                        <h3>{title}</h3>\n'
             f'                        <p class="insight-excerpt">{excerpt}</p>\n'
-            f'                        <span class="insight-read-more">Read on Substack &rarr;</span>\n'
+            f'                        <span class="insight-read-more">Read on Substack</span>\n'
             f'                    </div>\n'
             f'                </a>'
         )
@@ -317,7 +317,7 @@ def render_home_cards(items, limit=3):
             f'                    <span class="linkedin-topic">{topic}</span>\n'
             f'                    <h3>{title}</h3>\n'
             f'                    <p>{excerpt}</p>\n'
-            f'                    <span class="linkedin-read-more">Read on Substack &rarr;</span>\n'
+            f'                    <span class="linkedin-read-more">Read on Substack</span>\n'
             f'                </a>'
         )
     return "\n".join(cards)

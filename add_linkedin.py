@@ -96,7 +96,7 @@ def render_cards(posts):
             f'                    <span class="linkedin-topic">{topic}</span>\n'
             f'                    <h3>{title}</h3>\n'
             f'                    <p>{blurb}</p>\n'
-            f'                    <span class="linkedin-read-more">Read on LinkedIn &rarr;</span>\n'
+            f'                    <span class="linkedin-read-more">Read on LinkedIn</span>\n'
             f'                </a>'
         )
     return "\n".join(cards)
