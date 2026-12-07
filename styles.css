@@ -4998,3 +4998,25 @@ body.refresh .lwb-bl, body.refresh .lwb-br { justify-content: flex-start; }
 body.refresh .lwb-tr .lwb-name { font-size: 1.2rem; }
 @media (max-width: 768px) { body.refresh .lwb-tr .lwb-name { font-size: 1rem; } }
 body.refresh .lwb-bl, body.refresh .lwb-br { padding-top: calc(1.25rem + 4px); }
+
+/* Results zone map (framework.html assessment modal). Zones mirror getProfile() in assessment.js. */
+.quadrant-chart .zone-map { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.zone-map .zone { stroke: none; }
+.zone-map .fracture { fill: #e2e5eb; }
+.zone-map .friction { fill: #f6f1e7; }
+.zone-map .friction-culture { fill: #fbe9e9; }
+.zone-map .friction-systems { fill: #e3eefa; }
+.zone-map .high-performance { fill: var(--primary); }
+.zone-map .zone-edge { stroke: var(--ink, #1a202c); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.zone-map .zone-split { stroke: var(--ink, #1a202c); stroke-width: 1px; stroke-dasharray: 4 4; opacity: 0.45; vector-effect: non-scaling-stroke; }
+.quadrant-chart .zone-label { position: absolute; transform: translate(-50%, -50%); text-align: center; font-family: var(--font-display, inherit); font-weight: 600; font-size: 0.72rem; line-height: 1.2; color: var(--ink, #1a202c); pointer-events: none; white-space: nowrap; }
+.quadrant-chart .zl-hp { left: 81%; top: 17%; color: #fff; }
+.quadrant-chart .zl-culture { left: 22%; top: 20%; }
+.quadrant-chart .zl-friction { left: 62%; top: 34%; }
+.quadrant-chart .zl-systems { left: 80%; top: 74%; }
+.quadrant-chart .zl-fracture { left: 22%; top: 77%; }
+@media (max-width: 480px) { .quadrant-chart .zone-label { font-size: 0.62rem; } }
+body.refresh .quadrant-chart .result-dot { width: 18px; height: 18px; border-width: 3px; }
+body.refresh .quadrant-chart { overflow: visible; margin-left: auto; margin-right: auto; }
+body.refresh .quadrant-chart .axis-label.heart-label { left: -2.1rem; }
+body.refresh .quadrant-chart .axis-label.head-label { bottom: -1.7rem; }

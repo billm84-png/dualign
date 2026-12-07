@@ -334,15 +334,31 @@
                         <p class="results-subtitle" id="resultsGreeting">Here's how your organization balances Heart and Head</p>
 
                         <div class="quadrant-chart">
-                            <div class="axis-line horizontal"></div>
-                            <div class="axis-line vertical"></div>
-                            <div class="quadrant top-left"><span>Culture strong,<br>systems weak</span></div>
-                            <div class="quadrant top-right"><span>Balanced<br>leadership</span></div>
-                            <div class="quadrant bottom-left"><span>Fracture<br>Zone</span></div>
-                            <div class="quadrant bottom-right"><span>Systems strong,<br>culture fragile</span></div>
+                            <!-- Zones drawn from getProfile() in assessment.js: Heart% + Head% of 160 or more is High-Performance,
+                                 100-159 is Friction (split at 60% Heart / 60% Head), under 100 is Fracture.
+                                 Scores move in 4% steps, so each boundary sits halfway between two possible scores
+                                 (158, 98, 58). Axes run 14-106% so dots at 20% or 100% aren't clipped.
+                                 Generated; if the scoring rules change, regenerate rather than hand-edit. -->
+                            <svg class="zone-map" viewBox="0 0 92 92" preserveAspectRatio="none" aria-hidden="true">
+                                <polygon class="zone fracture" points="0,92 70.0,92.0 0.0,22.0"/>
+                                <polygon class="zone friction-culture" points="44.0,6.0 38.0,0.0 0,0 0.0,22.0 26.0,48.0 44.0,48.0"/>
+                                <polygon class="zone friction-systems" points="70.0,92.0 92,92 92.0,54.0 86.0,48.0 44.0,48.0 44.0,66.0"/>
+                                <polygon class="zone friction" points="86.0,48.0 44.0,6.0 44.0,48.0"/>
+                                <polygon class="zone friction" points="26.0,48.0 44.0,66.0 44.0,48.0"/>
+                                <polygon class="zone high-performance" points="92.0,54.0 92,0 38.0,0.0"/>
+                                <line class="zone-edge" x1="0" y1="22" x2="70" y2="92"/>
+                                <line class="zone-edge" x1="38" y1="0" x2="92" y2="54"/>
+                                <line class="zone-split" x1="44" y1="66" x2="44" y2="6"/>
+                                <line class="zone-split" x1="26" y1="48" x2="86" y2="48"/>
+                            </svg>
+                            <span class="zone-label zl-hp">High-Performance<br>Zone</span>
+                            <span class="zone-label zl-culture">Friction:<br>culture strong,<br>systems weak</span>
+                            <span class="zone-label zl-friction">Friction<br>Zone</span>
+                            <span class="zone-label zl-systems">Friction:<br>systems strong,<br>culture fragile</span>
+                            <span class="zone-label zl-fracture">Fracture<br>Zone</span>
                             <div class="result-dot" id="resultDot"></div>
-                            <div class="axis-label head-label">Head &rarr;</div>
-                            <div class="axis-label heart-label">Heart &rarr;</div>
+                            <div class="axis-label head-label">Head</div>
+                            <div class="axis-label heart-label">Heart</div>
                         </div>
 
                         <div class="scores-display">

@@ -262,10 +262,12 @@ function showResults() {
     document.getElementById('heartScoreDisplay').textContent = heartPct + '%';
     document.getElementById('headScoreDisplay').textContent = headPct + '%';
 
-    // Position dot on quadrant (with some padding)
+    // Position dot on the zone map. Axes run 14-106% (the possible 20-100%
+    // plus padding), matching the zone polygons in framework.html, so the dot
+    // always lands inside the zone getProfile() names.
     const dot = document.getElementById('resultDot');
-    const xPos = 10 + (headPct * 0.8); // 10-90% range
-    const yPos = 90 - (heartPct * 0.8); // Inverted for Y axis
+    const xPos = (headPct - 14) / 92 * 100;
+    const yPos = (106 - heartPct) / 92 * 100;
     dot.style.left = xPos + '%';
     dot.style.top = yPos + '%';
 
