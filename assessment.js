@@ -391,7 +391,7 @@ function downloadResultsPDF() {
         '<div class="next-steps">' +
         '<h3>What\'s Next?</h3>' +
         '<p>Your results reveal opportunities to strengthen your leadership approach. If you\'d like to explore how to build on your strengths and address gaps, I\'d welcome a conversation.</p>' +
-        '<p><strong>Bill Maggio</strong> | bill@dualign.io | (475) 284-5315<br>dualign.io/contact</p>' +
+        '<p><strong>William J. Maggio</strong> | bill@dualign.io | (475) 284-5315<br>dualign.io/contact</p>' +
         '</div>' +
         '<div class="footer">Dualign &copy; 2026 | This assessment is for informational purposes only.</div>' +
         '</body></html>';

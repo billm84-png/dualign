@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate the Insights page from Bill Maggio's Substack RSS feed.
+Generate the Insights page from William J. Maggio's Substack RSS feed.
 
 Fetches https://williamjmaggio.substack.com/feed, then rewrites the
 marker-delimited regions in:
@@ -334,8 +334,8 @@ def render_jsonld(items):
             "mainEntityOfPage": a["link"],
             "author": {
                 "@type": "Person",
-                "@id": f"{SITE_ORIGIN}/about.html#bill-maggio",
-                "name": "Bill Maggio",
+                "@id": f"{SITE_ORIGIN}/about.html#william-j-maggio",
+                "name": "William J. Maggio",
                 "url": f"{SITE_ORIGIN}/about.html",
             },
             "publisher": {
@@ -355,7 +355,7 @@ def render_jsonld(items):
         "@type": "Blog",
         "@id": f"{SITE_ORIGIN}/insights.html#blog",
         "name": "Dualign Insights",
-        "description": "Long-form essays on leadership, operations, culture, and AI governance from Bill Maggio, founder of Dualign.",
+        "description": "Long-form essays on leadership, operations, culture, and AI governance from William J. Maggio, founder of Dualign.",
         "url": f"{SITE_ORIGIN}/insights.html",
         "publisher": {
             "@type": "Organization",
@@ -364,8 +364,8 @@ def render_jsonld(items):
         },
         "author": {
             "@type": "Person",
-            "@id": f"{SITE_ORIGIN}/about.html#bill-maggio",
-            "name": "Bill Maggio",
+            "@id": f"{SITE_ORIGIN}/about.html#william-j-maggio",
+            "name": "William J. Maggio",
             "url": f"{SITE_ORIGIN}/about.html",
         },
         "blogPost": blog_posts,
@@ -386,7 +386,7 @@ def replace_region(text, start_marker, end_marker, new_inner, label):
 
 def render_llms_section(items):
     lines = ["## Writing & Insights", "",
-             "Bill Maggio publishes long-form essays on leadership, operating discipline, "
+             "William J. Maggio publishes long-form essays on leadership, operating discipline, "
              "culture, and AI governance. Read the full archive at "
              "https://williamjmaggio.substack.com/ or the curated list at "
              f"{SITE_ORIGIN}/insights.html.", ""]

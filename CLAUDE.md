@@ -4,12 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Dualign** ("Dual + Align") is Bill Maggio's fractional executive advisory practice, with the tagline "Leadership in Balance." The business helps CEOs, founders, owners, and C-suite leaders align emotional intelligence (Heart) with analytical rigor (Head). This static marketing website features the Lead with Both leadership framework and an interactive Executive Alignment Risk Scan. It brings heart and head to the decisions leaders make about people and performance. Heart and Head remain the framework's two dimensions (labels, scores, quadrant axes, and the 10 assessment questions).
+**Dualign** ("Dual + Align") is William J. Maggio's fractional executive advisory practice, with the tagline "Leadership in Balance." The business helps CEOs, founders, owners, and C-suite leaders align emotional intelligence (Heart) with analytical rigor (Head). This static marketing website features the Lead with Both leadership framework and an interactive Executive Alignment Risk Scan. It brings heart and head to the decisions leaders make about people and performance. Heart and Head remain the framework's two dimensions (labels, scores, quadrant axes, and the 10 assessment questions).
 
 **Domain**: dualign.io
 **Repository**: https://github.com/billm84-png/Dualign
 **Hosting**: GitHub Pages (deployed from `main` branch)
-**Contact**: Bill Maggio, bill@dualign.io, (475) 284-5315
+**Contact**: William J. Maggio, bill@dualign.io, (475) 284-5315
 
 ## Development
 
@@ -122,6 +122,8 @@ Both `services.html` and `about.html` end with an `.assessment-cta` section link
 A single Google Apps Script endpoint handles all form submissions. Setup details are in `GOOGLE_SHEETS_SETUP.md`. The script uses `GmailApp.sendEmail()` with a Gmail alias (bill@dualign.io via Porkbun SMTP) for all outbound email. Google Sheet has three tabs: "Assessment Leads", "Contact Inquiries", "Tasks". Assessment submissions include a `sendCopy` flag — when checked, the user receives their results via email.
 
 ### Branding
+
+- **Name**: Every public and machine-readable mention (visible copy, meta tags, JSON-LD `name`/`@id`, llms.txt, llms-full.txt, generator templates in `generate_insights.py` and `add_linkedin.py`) uses **William J. Maggio**, never "Bill Maggio". Quoted testimonials keep their original wording.
 
 - **Brand colors**: Navy primary (`--primary`: #1a365d), Heart red (`--heart`: #e53e3e), Head blue (`--head`: #3182ce)
 - **Font**: Inter (Google Fonts CDN)

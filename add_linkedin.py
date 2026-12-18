@@ -113,8 +113,8 @@ def render_jsonld(posts):
                 "headline": p["title"],
                 "author": {
                     "@type": "Person",
-                    "@id": "https://dualign.io/about.html#bill-maggio",
-                    "name": "Bill Maggio",
+                    "@id": "https://dualign.io/about.html#william-j-maggio",
+                    "name": "William J. Maggio",
                     "url": "https://dualign.io/about.html",
                 },
                 "publisher": {
