@@ -32,7 +32,7 @@ No build tools, package manager, or local server required. Open any HTML file di
 
 ### Key Patterns to Know
 
-**Nav and footer are duplicated across all HTML files.** There is no templating. When changing navigation links, footer content, or the mobile menu script, you must update every HTML file. The nav includes: Home, About, Services, Framework, Assessment, Insights, Contact. Insights also appears in the footer link list. Privacy/Terms are footer-only, not in nav. `todo.html` is deliberately hidden from both nav and footer.
+**Nav and footer are duplicated across all HTML files.** There is no templating. When changing navigation links, footer content, or the mobile menu script, you must update every HTML file. The nav includes: Home, About, Services, Framework, Assessment, AI Alignment (external link to https://ai.dualign.io/readiness), Insights, Contact. Insights also appears in the footer link list. Privacy/Terms are footer-only, not in nav. `todo.html` is deliberately hidden from both nav and footer.
 
 **`class="active"` on nav links**: about, services, framework, contact, and insights pages each mark their own nav link with `class="active"`. `index.html`, `privacy.html`, `terms.html`, and `todo.html` do not set an active nav link. Maintain this convention when editing nav markup.
 

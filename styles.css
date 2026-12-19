@@ -5020,3 +5020,14 @@ body.refresh .quadrant-chart .result-dot { width: 18px; height: 18px; border-wid
 body.refresh .quadrant-chart { overflow: visible; margin-left: auto; margin-right: auto; }
 body.refresh .quadrant-chart .axis-label.heart-label { left: -2.1rem; }
 body.refresh .quadrant-chart .axis-label.head-label { bottom: -1.7rem; }
+
+/* AI Alignment prompt on the AI Governance service card */
+.service-card .service-card-link { margin-top: 0.75rem; }
+.service-card .service-card-link a { color: var(--head); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Eight nav links: keep each on one line and tighten spacing before the 768px hamburger */
+.nav-links a { white-space: nowrap; }
+@media (min-width: 769px) and (max-width: 1000px) {
+    .nav-links { gap: 1.1rem; }
+    .nav-links a { font-size: 0.85rem; }
+}
