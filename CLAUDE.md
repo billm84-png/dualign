@@ -19,7 +19,7 @@ No build tools, package manager, or local server required. Open any HTML file di
 
 ### File Layout
 
-- 8 HTML pages: `index.html`, `about.html`, `services.html`, `framework.html`, `contact.html`, `insights.html`, `privacy.html`, `todo.html` (plus `terms.html`)
+- 9 public HTML pages: `index.html`, `about.html`, `services.html`, `framework.html`, `contact.html`, `insights.html`, `privacy.html`, `terms.html`, `book.html`, plus the hidden `todo.html`
 - `styles.css` — single stylesheet, CSS custom properties in `:root` for theming
 - `assessment.js` — interactive Executive Alignment Risk Scan (modal in `framework.html`)
 - `generate_insights.py` — regenerates the Insights page from the Substack RSS feed (see Insights Page section)
@@ -85,6 +85,19 @@ The homepage "Latest Insights" section (the LinkedIn one, distinct from the Subs
 - `llms-full.txt` `<!-- linkedin:start/end -->` — the AI-search list
 
 **Do not hand-edit those regions** — edit `linkedin_posts.json` (or use the script) and re-render. Only the newest `--max` (default 3) posts show on the homepage; older entries stay archived in the JSON. Usage: `python3 add_linkedin.py <url> --topic "Leadership" --title "…" --blurb "…"` (also `--render`, `--list`, `--remove <url>`, best-effort `--fetch`). Stdlib-only. The intended flow: paste the post URL to Claude → Claude reads it (WebFetch works on individual LinkedIn post URLs) and drafts title/blurb in Bill's voice → runs the script. This satisfies the [[#Branding]] voice rules and keeps editorial control over what reaches the homepage.
+
+### Lead with Both book (book.html + book/render_book.py)
+
+`book/availability.json` is the single source for the book's stage (`preorder`, `available`, `evergreen`), its labels, dates and retailer URL. It is a copy of the shared file in the design review folder, so refresh it with `python3 book/render_book.py --refresh-from <path>` rather than editing it by hand. `render_book.py` (stdlib only) rewrites these regions from it:
+- `<!-- BOOK-STRIP:START/END -->` right after `<body>` on all 9 public pages: the announcement strip above the sticky nav. It links to `book.html`, except on `book.html` itself, where it goes to Amazon. At `evergreen` the region renders empty.
+- every `<span data-book="order">` and `<span data-book="date">`: the button label and the date line.
+- every `<a data-book-href="retailer" href=...>`: the retailer link, and the `book:release_date` meta on `book.html`.
+- `<!-- BOOK-JSONLD:START/END -->` in `book.html`: the Book JSON-LD, with the offer availability set by the stage.
+- `<!-- book:start/end -->` in `llms.txt` and `llms-full.txt`.
+
+**Do not hand-edit those regions.** Change the stage in `availability.json`, run `python3 book/render_book.py`, then `--check` (exits 1 if any page is out of date). `--stage <name>` renders a temporary override for testing; run without it to go back. Every run validates the settings first and renders every page in memory before writing, so a bad file or a missing marker exits 2 and changes nothing. `--refresh-from <path> --check` compares the pages to a shared file without copying it. The stage never changes on a timer. Pages need no JavaScript. `book.js` only counts clicks on `[data-book-place]` links via the existing GA4 tag (`book_link_click`, `book_retailer_click`).
+
+Permanent placements, which stay at every stage: the homepage `#feature` section ("Heart and Head in practice"), the About `#author` note, the Framework `#further` bridge, the Services `#pricing` link to `book.html#decision`, the Insights `#reading` line (outside the generated ARTICLES region) and the footer link "Lead with Both (book)" on every page. The book is not a top-level nav item. Customer stories on these pages stay anonymous.
 
 ### Assessment Flow (assessment.js + framework.html)
 

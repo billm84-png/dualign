@@ -45,6 +45,12 @@
         "sameAs": [
             "https://www.linkedin.com/in/william-j-maggio"
         ],
+        "subjectOf": {
+            "@type": "Book",
+            "@id": "https://dualign.io/book.html#book",
+            "name": "Lead with Both",
+            "url": "https://dualign.io/book.html"
+        },
         "worksFor": {
             "@type": "Organization",
             "@id": "https://dualign.io/#organization",
@@ -84,6 +90,9 @@
     </script>
 </head>
 <body class="refresh">
+<!-- BOOK-STRIP:START -->
+<aside class="ribbon overlap angle enlarged" aria-label="Book announcement"><a href="book.html" data-book-place="strip"><img src="book-cover-3d-strip.webp" alt="" width="68" height="75"><span class="bookname"><strong>Lead with Both</strong><span class="by"> by William J. Maggio</span></span><span class="availability">Available for preorder <span aria-hidden="true">&rarr;</span></span></a></aside>
+<!-- BOOK-STRIP:END -->
     <nav>
         <div class="nav-container">
             <a href="/" class="logo"><img src="logo.png" alt="Dualign - Leadership in Balance"></a>
@@ -153,6 +162,7 @@
                     <p>I've stared at a revenue forecast that dropped 25% overnight and addressed a company of 3,200 people with honesty instead of spin. I've flown to client sites for crisis recoveries. I've built a business from a whiteboard pitch into a division that generated half the company's revenue.</p>
                     <p>That experience is exactly why you don't have to figure it out alone.</p>
                     <p>Today, I partner with boards, CEOs, founders, owners and executive teams at $5M&ndash;$500M companies who are navigating scale, transformation, friction or transition. Dualign provides senior-level operational leadership without the commitment or cost of a full-time hire.</p>
+                    <aside class="bio-book" id="author"><a class="art" href="book.html"><img src="book-cover.jpg" alt="Lead with Both by William J. Maggio" width="600" height="897" loading="lazy"></a><div><h3>Why I wrote <em>Lead with Both</em></h3><p>How do you know when someone&rsquo;s ready for a bigger assignment? What if you see it before they do? I wrote this book for the person taking on that assignment and the one deciding whether to give them the chance.</p><a class="readbook" href="book.html">About the book <span aria-hidden="true">&rarr;</span></a></div></aside>
 
                     <div class="proven-theses">
                         <h3>Proven Theses</h3>
@@ -230,6 +240,7 @@
             <p class="footer-brand">Dualign <span class="tagline">Leadership in Balance</span></p>
             <p>&copy; 2026 All rights reserved.</p>
             <ul class="footer-links">
+                <li><a href="book.html">Lead with Both (book)</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="framework.html">Framework</a></li>
@@ -246,5 +257,6 @@
             document.querySelector('.nav-links').classList.toggle('active');
         });
     </script>
+    <script src="book.js" defer></script>
 </body>
 </html>

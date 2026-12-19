@@ -52,7 +52,13 @@
             "@id": "https://dualign.io/about.html#william-j-maggio",
             "name": "William J. Maggio",
             "jobTitle": "Founder & Managing Partner",
-            "url": "https://www.linkedin.com/in/william-j-maggio"
+            "url": "https://www.linkedin.com/in/william-j-maggio",
+            "subjectOf": {
+                "@type": "Book",
+                "@id": "https://dualign.io/book.html#book",
+                "name": "Lead with Both",
+                "url": "https://dualign.io/book.html"
+            }
         },
         "areaServed": [
             {
@@ -241,6 +247,9 @@
     </script>
 </head>
 <body class="refresh">
+<!-- BOOK-STRIP:START -->
+<aside class="ribbon overlap angle enlarged" aria-label="Book announcement"><a href="book.html" data-book-place="strip"><img src="book-cover-3d-strip.webp" alt="" width="68" height="75"><span class="bookname"><strong>Lead with Both</strong><span class="by"> by William J. Maggio</span></span><span class="availability">Available for preorder <span aria-hidden="true">&rarr;</span></span></a></aside>
+<!-- BOOK-STRIP:END -->
     <nav>
         <div class="nav-container">
             <a href="/" class="logo"><img src="logo.png" alt="Dualign - Leadership in Balance"></a>
@@ -314,13 +323,26 @@
         </div>
     </section>
 
-    <section class="heart-head-difference">
-        <div class="heart-head-difference-container">
-            <h2>Lead with Both</h2>
+    <section class="heart-head-difference" id="feature">
+        <div class="heart-head-difference-container paired">
             <div class="hhd-body">
-                <p>Strategy fails when it's built in a boardroom and handed down. It succeeds when leaders at every level understand it, believe in it, and execute it in rhythm.</p>
-                <p>Lead with Both is how we do that. It brings heart and head to the decisions leaders make about people and performance. That means disciplined operational analysis paired with the emotional intelligence to move people through uncertainty. It's a leadership posture refined across 30+ years of global experience, and it's the lens through which every engagement runs.</p>
-                <p><a href="framework.html" class="text-link">Read the framework</a></p>
+                <h2>Heart and Head in practice</h2>
+                <p>After nearly 30 years on the account, our manager told her counterpart she was retiring. Turns out he was, too.</p>
+                <p>We&rsquo;d spent about 18 months planning the handoff. The customer already knew her successor. Our manager stayed on for six months to coach her.</p>
+                <p><strong>If your account manager retired on Friday, who would your customer call on Monday?</strong></p>
+                <p>Lead with Both brings heart and head to the decisions leaders make about people and performance.</p>
+                <a href="framework.html" class="text-link">Read the framework</a>
+            </div>
+            <div class="companion" id="cover">
+                <a class="art" href="book.html"><img src="book-cover-3d.webp" alt="Lead with Both by William J. Maggio" width="720" height="800" loading="lazy"></a>
+                <div>
+                    <p class="overline">The book</p>
+                    <h3><a href="book.html">Lead with Both</a></h3>
+                    <p class="byline">William J. Maggio</p>
+                    <p class="date"><span data-book="date">Coming April 20, 2027</span></p>
+                    <a class="readbook" href="book.html">About the book <span aria-hidden="true">&rarr;</span></a>
+                    <a class="orderlink" data-book-place="home-feature" data-book-href="retailer" href="https://www.amazon.com/dp/B0HQP4SS58/" target="_blank" rel="noopener noreferrer"><span data-book="order">Preorder on Amazon</span> <span aria-hidden="true">&#8599;</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
             </div>
         </div>
     </section>
@@ -450,6 +472,7 @@
             <p class="footer-about">Dualign is an executive and strategic advisory firm founded by William J. Maggio. We help CEOs, founders, owners, and boards of $5M&ndash;$500M companies align leadership behavior with enterprise strategy, using the Lead with Both framework to balance emotional intelligence with analytical rigor.</p>
             <p>&copy; 2026 All rights reserved.</p>
             <ul class="footer-links">
+                <li><a href="book.html">Lead with Both (book)</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="framework.html">Framework</a></li>
@@ -490,5 +513,6 @@
             });
         })();
     </script>
+    <script src="book.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "activeStage": "preorder",
+  "title": "Lead with Both",
+  "author": "William J. Maggio",
+  "publicationDate": "2027-04-20",
+  "bookUrl": "https://dualign.io/book.html",
+  "retailerUrl": "https://www.amazon.com/dp/B0HQP4SS58/",
+  "stages": {
+    "preorder": {
+      "showStrip": true,
+      "stripLabel": "Available for preorder",
+      "retailerLabel": "Preorder on Amazon",
+      "dateLabel": "Coming April 20, 2027",
+      "offerAvailability": "https://schema.org/PreOrder"
+    },
+    "available": {
+      "showStrip": true,
+      "stripLabel": "Available now",
+      "retailerLabel": "Buy on Amazon",
+      "dateLabel": "Published April 20, 2027",
+      "offerAvailability": "https://schema.org/InStock"
+    },
+    "evergreen": {
+      "showStrip": false,
+      "stripLabel": null,
+      "retailerLabel": "Buy on Amazon",
+      "dateLabel": "Published April 20, 2027",
+      "offerAvailability": "https://schema.org/InStock"
+    }
+  }
+}

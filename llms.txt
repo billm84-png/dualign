@@ -27,6 +27,15 @@ The Executive Alignment Risk Scan is a free 5-minute assessment that measures le
 
 The AI Strategy Alignment Check (https://ai.dualign.io/readiness) is a check for executive teams. It compares how each executive sees the company's AI priorities, boundaries, owners and measures, so gaps show up before the board conversation. Visitors can print a board discussion guide and open a one-page template.
 
+<!-- book:start -->
+## Book: Lead with Both
+
+Lead with Both: Five Principles for Executives Who Refuse to Choose Between People and Performance, by William J. Maggio (Advantage Books). Coming April 20, 2027. Part memoir, part playbook: each of the five principles pairs a real decision with a practical framework and questions for the reader.
+
+- Book page: https://dualign.io/book.html
+- Preorder on Amazon: https://www.amazon.com/dp/B0HQP4SS58/
+<!-- book:end -->
+
 ## Contact
 
 - Phone: (475) 284-5315
@@ -41,6 +50,7 @@ The AI Strategy Alignment Check (https://ai.dualign.io/readiness) is a check for
 - [Lead with Both Framework](https://dualign.io/framework.html)
 - [Executive Alignment Risk Scan](https://dualign.io/framework.html#assessment)
 - [AI Strategy Alignment Check](https://ai.dualign.io/readiness)
+- [Lead with Both (book)](https://dualign.io/book.html)
 - [Insights](https://dualign.io/insights.html)
 - [Contact](https://dualign.io/contact.html)
 - [Privacy Policy](https://dualign.io/privacy.html)

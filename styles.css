@@ -5031,3 +5031,173 @@ body.refresh .quadrant-chart .axis-label.head-label { bottom: -1.7rem; }
     .nav-links { gap: 1.1rem; }
     .nav-links a { font-size: 0.85rem; }
 }
+
+
+/* ==========================================================================
+   Lead with Both: book strip, homepage feature, book page and placements.
+   Markup for the strip and the stage-dependent wording is rendered by
+   book/render_book.py from book/availability.json.
+   ========================================================================== */
+.visually-hidden {position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Announcement strip above the navigation */
+.ribbon {background:var(--primary,#142850);color:#fff;position:relative;z-index:1001;isolation:isolate}
+.ribbon a {box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:12px;text-align:left;color:inherit;text-decoration:none;font:400 14px/1.35 Inter,sans-serif;padding:6px 10px;min-height:48px}
+.ribbon a:hover .availability,.ribbon a:focus-visible .availability{text-decoration:underline;text-underline-offset:4px}
+.ribbon a:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
+.ribbon strong{font:600 19px/1.2 'Source Serif 4',Georgia,serif}
+.ribbon .by{font-size:14px;margin-left:2px}
+.ribbon .availability{font-weight:500;border-left:1px solid #99aecb;padding-left:16px;margin-left:4px}
+.ribbon .availability span{margin-left:4px;font-size:1.1em}
+.ribbon img {display:block;width:auto;height:38px;flex:none;box-shadow:0 0 0 1px #d3dcea,1px 2px 4px #06142944}
+.overlap a{padding-block:5px;min-height:46px;gap:14px}
+.overlap img{height:58px;margin-bottom:-22px;box-shadow:0 0 0 1px #f6f8fb,1px 3px 6px #06142942}
+.ribbon+nav {position:sticky;top:0;margin-bottom:-100.2px}
+@media(max-width:768px){.ribbon+nav{margin-bottom:-80.6px}.ribbon .by{display:none}}
+@media(max-width:560px){
+.ribbon a{gap:9px;font-size:12px;padding-inline:6px}
+.ribbon strong{font-size:17px}
+.ribbon .availability{padding-left:9px;margin-left:0}
+.ribbon .availability span{margin-left:0}
+.ribbon img{height:35px}
+.overlap img{height:42px;margin-bottom:0}
+}
+@media(max-width:370px){
+.ribbon a{gap:6px;font-size:11.5px}
+.ribbon strong{font-size:15px}
+.ribbon .availability{padding-left:6px}
+}
+@media(max-width:305px){.ribbon a {flex-wrap:wrap}.overlap img{margin:0}}
+
+
+.ribbon.larger img {height:66px;margin-bottom:-30px}
+.ribbon.angle img {height:66px; margin:-3.5px -9px -26.5px -11px; box-shadow:none;filter:drop-shadow(0 0 .65px #f6f8fb) drop-shadow(0 2px 1px #06142922)}
+@media(max-width:560px){
+ .ribbon.angle img {height:48px;margin:-3px -6px -3px -8px}
+ .ribbon.larger a{padding-block:2px}
+ .ribbon.larger img {height:48px;margin-bottom:0}
+}
+.ribbon.angle.enlarged img{height:75px;margin:-4px -10.7px -35px -12.66px}
+@media(max-width:560px){
+ body.refresh .ribbon.enlarged a{padding-block:2px}
+ body.refresh .ribbon.enlarged img{height:54.5px;margin:-3px -7.8px -3.5px -9.2px}
+}
+
+
+/* Book placements */
+#feature,#author,#reading,#pricing,#further,#why,#decision {scroll-margin-top:105px}
+.footer-links {flex-wrap:wrap; gap:.9rem 1.55rem}
+.footer-links a {display:inline-block}
+body.refresh .readbook,.orderlink,.contextlink {font:500 1rem/1.55 var(--font-body);color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px;display:inline-block}
+.readbook:hover,.orderlink:hover,.contextlink:hover {color:var(--primary)}
+.art img,.volume img {width:100%;height:auto;display:block}
+.art {display:block}
+.art img[src$="flat.jpg"] {box-shadow:1px 5px 12px #14285024}
+.companion h3 a {color:inherit;text-decoration:none}
+.companion h3 a:hover {text-decoration:underline}
+.row {display:flex;flex-wrap:wrap;gap:1rem 1.75rem;align-items:center}
+.buy {display:inline-block;padding:.92rem 1.5rem;color:white;background:var(--accent);font:600 .98rem/1.45 var(--font-body);text-decoration:none;border-radius:var(--radius-sm)}
+.buy:hover {background:var(--primary)}
+.buy span+span {margin-left:.35em}
+body.refresh .overline {font:600 .76rem/1.5 var(--font-body);letter-spacing:.105em;text-transform:uppercase;color:var(--accent);margin:0 0 .7rem}
+body.refresh .date {font:400 .94rem/1.6 var(--font-body);color:var(--text-medium);margin:1rem 0}
+body.refresh .paired {grid-template-columns:1.14fr 1fr;align-items:center;gap:clamp(1.5rem,4vw,4rem)}
+body.refresh .paired h2 {margin:0 0 1rem}
+body.refresh .paired p {line-height:1.65}
+body.refresh .paired .overline {font-size:.75rem;color:var(--accent);margin-bottom:.45rem}
+.companion {display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(176px,1.12fr);border-left:1px solid var(--rule);padding:1rem 0 1rem 1vw;gap:1.1vw}
+.companion .art {max-width:215px}
+.companion h3 {font:600 clamp(1.5rem,2.1vw,1.85rem)/1.16 var(--font-display);color:var(--ink);letter-spacing:-.025em}
+body.refresh .companion .byline {font-size:1rem;margin:.4rem 0 1.2rem}
+body.refresh .companion .date {font-size:.9rem;margin:.5rem 0}
+.companion .readbook,.companion .orderlink {display:block;width:fit-content;padding:.27rem 0}
+.companion .orderlink {font-size:.92rem}
+.shelf,.measure,.framework-book>div {max-width:1100px;margin:auto;display:grid;align-items:center}
+.framework-book,.practice {background:var(--bg-light);padding:4rem 2rem;border-top:1px solid var(--rule)}
+.book-info h1 {color:var(--ink);line-height:1.07;letter-spacing:-.04em}
+.book-info .subtitle {font:400 clamp(1.5rem,2.15vw,1.87rem)/1.31 var(--font-display);color:var(--text-medium);margin:.85rem 0 1.6rem;max-width:35rem;text-wrap:pretty}
+.introcopy,.measure p,.framework-book p {line-height:1.68;font-size:1.1rem}
+.bio-book {display:grid;grid-template-columns:110px 1fr;align-items:center;gap:1.8rem;padding:2rem 0;border-block:1px solid var(--rule);margin:2.25rem 0}
+body.refresh .bio-book h3 {margin:0 0 .65rem;font-size:1.5rem}
+body.refresh .bio-book p {font-size:1rem;margin:0 0 .7rem}
+.framework-book>div {grid-template-columns:155px 1fr;gap:2rem;max-width:920px}
+.framework-book h2,.measure h2 {color:var(--ink);font-size:2.1rem;line-height:1.18;text-wrap:balance}
+.framework-book p {margin:.8rem 0}
+#pricing {margin-top:.6rem}
+#pricing .contextlink {font-size:.94rem}
+.related {border-block:1px solid var(--rule);padding:1.4rem 0;margin:2rem 0}
+.book-page {padding-top:100px}
+.book-intro {background:var(--bg-light);padding:3rem 2rem 3.5rem;border-bottom:1px solid var(--rule)}
+.shelf {grid-template-columns:1.55fr 1fr;gap:4%}
+.book-info h1 {font-size:clamp(3.45rem,6vw,5.25rem)}
+.book-info .overline:before {content:"";display:block;width:48px;border-top:4px solid var(--heart);margin-bottom:1.65rem}
+.introcopy {max-width:35rem}
+body.refresh .book-info .date {margin:1.7rem 0 .85rem}
+.volume {width:100%;max-width:384px;justify-self:center}
+.letter,.practice {padding:4.8rem 2rem}
+.measure {align-items:start;grid-template-columns:1fr 1.6fr;gap:6%}
+.measure p {margin:0 0 1.1rem}
+.measure .signature {font-size:1rem;color:var(--text-medium);margin-top:.65rem}
+.measure .row {margin-top:1.6rem}
+#cover {scroll-margin-top:125px}
+.principles {border-block:1px solid var(--rule);margin:1.6rem 0;padding:.95rem 0}
+.principles summary {color:var(--accent);cursor:pointer;font-weight:600}
+.principles p {margin:1rem 0}
+.principles dt {font-weight:600;color:var(--ink);margin-top:1rem}
+.principles dd {line-height:1.6;margin:.2rem 0 .55rem}
+@media(min-width:769px) and (max-width:940px){
+ body.refresh .paired {grid-template-columns:1fr 1fr}
+ .companion {grid-template-columns:1fr;text-align:center;justify-items:center}
+ .companion .art {max-width:140px}
+ .companion a {margin:auto}
+}
+@media(max-width:768px){
+ #feature,#author,#reading,#pricing,#further,#why,#decision {scroll-margin-top:84px}
+ .book-page {padding-top:80px}
+ .book-intro,.letter,.practice,.framework-book {padding:2.3rem 1.25rem}
+ body.refresh .paired,.measure {grid-template-columns:1fr;gap:1.6rem}
+ body.refresh .paired h2 {font-size:1.65rem;margin-bottom:.7rem}
+ body.refresh .paired .hhd-body p {font-size:1rem;line-height:1.55;margin-bottom:.8rem}
+ body.refresh .heart-head-difference:has(.paired) {padding-block:2rem}
+ .companion {border:none;border-top:1px solid var(--rule);padding:1.75rem 0 0;gap:1rem;grid-template-columns:minmax(0,140px) 1fr}
+ .companion .readbook,.companion .orderlink {font-size:.9rem;padding:.5rem 0}
+ body.refresh .companion .byline {margin:.35rem 0;font-size:.92rem}
+ body.refresh .companion .date {font-size:.82rem}
+ .bio-book,.framework-book>div {grid-template-columns:74px 1fr;gap:1.25rem;align-items:start}
+ .shelf,.book-info {display:contents}
+ .book-intro {display:grid;grid-template-columns:minmax(0,1fr);justify-items:start}
+ .book-info h1 {font-size:clamp(2.43rem,10vw,3.5rem);order:1}
+ .book-info .overline {order:0}
+ .book-info .overline:before {margin-bottom:1rem}
+ .book-info .subtitle {font-size:1.32rem;margin:.5rem 0 1rem;order:2}
+ .volume {order:3;width:clamp(150px,47vw,214px);justify-self:center}
+ .book-info .date {order:4}
+ body.refresh .book-info .date {margin:1.2rem 0 .65rem;font-size:.87rem}
+ .book-info .row {order:5}
+ .introcopy {order:6;margin-top:1.4rem}
+ .row {gap:1rem}
+ .row a {font-size:.94rem}
+ .buy {padding:.9rem 1.1rem}
+ .measure h2,.framework-book h2 {font-size:1.75rem}
+ .measure p,.introcopy,.framework-book p {font-size:1.02rem}
+ .footer-links {gap:.9rem 1.15rem}
+ .footer-links a {padding:.3rem 0}
+ .framework-book>div, .bio-book {display:block}
+ .framework-book .art,.bio-book .art {float:right;width:24%;margin:0 0 1rem 1rem}
+}
+@media(max-width:405px){
+ .companion {grid-template-columns:31% 1fr;gap:.65rem}
+ .companion h3 {font-size:1.3rem}
+}
+
+@media (max-width:560px) {
+ body.refresh #feature.heart-head-difference {padding-block:1.25rem}
+ body.refresh #feature .paired {gap:.8rem}
+ body.refresh #feature .hhd-body p {line-height:1.46;margin-bottom:.6rem}
+ body.refresh #feature .companion {padding-top:.9rem}
+}
+@media print {
+ .ribbon {display:none}
+ .ribbon+nav {margin-bottom:0}
+ .principles[open] dd, .principles dd {display:block}
+}
