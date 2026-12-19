@@ -1,6 +1,23 @@
 // Google Apps Script Web App URL
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxkmFC0nt4N0U7Bxhb_b_0g128wkbv9rbr5xvo43WINbn-EjFDGMvvA4f9XbfbR2c5RIw/exec';
 
+// Privacy notice version recorded with each Risk Scan submission (see privacy.html)
+const PRIVACY_NOTICE_VERSION = '2026-12';
+
+// Boxes the visitor actually clicked, so a default can be told apart from a choice
+const touchedChoices = {};
+document.addEventListener('change', function(e) {
+    if (e.target && (e.target.id === 'followUp' || e.target.id === 'marketingOptIn')) {
+        touchedChoices[e.target.id] = true;
+    }
+});
+
+function readChoice(id) {
+    const box = document.getElementById(id);
+    if (!box) return null;
+    return { checked: box.checked, changed: !!touchedChoices[id] };
+}
+
 // Assessment Questions — Executive Alignment Risk Scan
 const questions = [
     // Heart Questions (5) — Risk Management
@@ -190,6 +207,11 @@ function submitLead(e) {
     const sendCopyCheckbox = document.getElementById('sendCopy');
     const sendCopy = sendCopyCheckbox ? sendCopyCheckbox.checked : false;
 
+    // Follow-up and marketing choices. Each records the submitted value and
+    // whether the visitor changed the box; a default is not consent.
+    const followUp = readChoice('followUp');
+    const marketing = readChoice('marketingOptIn');
+
     // Build question responses array
     var responses = questions.map(function(q, idx) {
         return {
@@ -214,6 +236,9 @@ function submitLead(e) {
         profileType: profile.type,
         insights: profile.insights,
         sendCopy: sendCopy,
+        followUp: followUp,
+        marketing: marketing,
+        noticeVersion: PRIVACY_NOTICE_VERSION,
         responses: responses
     };
 
