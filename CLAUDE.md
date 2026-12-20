@@ -125,7 +125,7 @@ Sidebar with headshot, LinkedIn link, and four stat cards. Main content includes
 
 ### Contact Page Structure (contact.html)
 
-Three contact options in order: direct contact methods (phone/email), a "Book a Meeting" card linking to Microsoft Bookings (Outlook), and a contact form. The booking card links to an external Outlook `bookwithme` URL. The form POSTs to the Google Apps Script with `type: 'contact'`.
+Three contact options in order: direct contact methods (phone/email), a "Book a Meeting" card, and a contact form. The card's "Schedule a Conversation" button links to https://meet.dualign.io/, Dualign's booking page (it embeds Microsoft Shared Bookings and is maintained outside this repo), opening in a new tab. Since 2026-12-20 it is the only booking destination on the site; the older personal Outlook `bookwithme` page stays active but is no longer linked. The form POSTs to the Google Apps Script with `type: 'contact'`.
 
 ### Assessment CTA Sections
 
