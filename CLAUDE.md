@@ -111,6 +111,8 @@ Multi-step modal: Intro → 10 rating questions (5 Heart, 5 Head) → Lead captu
 
 Within zones, heart/head percentage thresholds (≥60% or <60%) determine the specific variant. There are 7 total profile variants, each with a unique insight narrative. Full scoring logic is documented in `Executive-Alignment-Risk-Scan-Analysis-Logic.docx`.
 
+The results screen's "Book an Alignment Brief" button (in `framework.html`, inside the modal markup) opens https://meet.dualign.io/ in a new tab and does not call `closeAssessment()`, so the person's results stay on screen behind the booking page.
+
 ### Homepage Structure (index.html)
 
 The homepage has four main content sections:
