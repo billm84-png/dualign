@@ -32,7 +32,7 @@ No build tools, package manager, or local server required. Open any HTML file di
 
 ### Key Patterns to Know
 
-**Nav and footer are duplicated across all HTML files.** There is no templating. When changing navigation links, footer content, or the mobile menu script, you must update every HTML file. The nav includes: Home, About, Services, Framework, Assessment, AI Alignment (external link to https://ai.dualign.io/readiness), Insights, Contact. Insights also appears in the footer link list. Privacy/Terms are footer-only, not in nav. `todo.html` is deliberately hidden from both nav and footer.
+**Nav and footer are duplicated across all HTML files.** There is no templating. When changing navigation links, footer content, or the mobile menu script, you must update every HTML file. The nav includes: Home, About, Services, Framework, Assessment, AI Alignment (external link to https://ai.dualign.io/readiness), Insights, Contact, then Book. The Book item is rendered by `book/render_book.py` into the `<!-- BOOK-NAV:START/END -->` region at the end of each `.nav-links` list (never hand-edit it): "Book" on desktop, marked active on book.html, and on phones a featured last item with the cover, the title and the stage's strip label. Insights also appears in the footer link list. Privacy/Terms are footer-only, not in nav. `todo.html` is deliberately hidden from both nav and footer.
 
 **`class="active"` on nav links**: about, services, framework, contact, and insights pages each mark their own nav link with `class="active"`. `index.html`, `privacy.html`, `terms.html`, and `todo.html` do not set an active nav link. Maintain this convention when editing nav markup.
 
@@ -92,6 +92,7 @@ The homepage "Latest Insights" section (the LinkedIn one, distinct from the Subs
 - `<!-- BOOK-STRIP:START/END -->` right after `<body>` on all 9 public pages: the announcement strip above the sticky nav. It links to `book.html`, except on `book.html` itself, where it goes to Amazon. At `evergreen` the region renders empty.
 - every `<span data-book="order">` and `<span data-book="date">`: the button label and the date line.
 - every `<a data-book-href="retailer" href=...>`: the retailer link, and the `book:release_date` meta on `book.html`.
+- `<!-- BOOK-NAV:START/END -->` at the end of every page's `.nav-links`: the Book menu item.
 - `<!-- BOOK-JSONLD:START/END -->` in `book.html`: the Book JSON-LD, with the offer availability set by the stage.
 - `<!-- book:start/end -->` in `llms.txt` and `llms-full.txt`.
 

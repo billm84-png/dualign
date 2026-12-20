@@ -20,6 +20,3 @@ Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
-
-# Block hidden pages
-Disallow: /todo.html

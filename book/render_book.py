@@ -148,6 +148,21 @@ def strip_html(cfg, st, page):
     )
 
 
+def nav_html(cfg, st, page):
+    """The Book item in the main menu: "Book" on desktop, a featured item in the phone menu."""
+    active = ' class="active" aria-current="page"' if page == BOOK_PAGE else ""
+    label = st.get("stripLabel") or ""
+    label_html = f'<span class="nb-label">{esc(label)}</span>' if label else ""
+    return (
+        '<li class="nav-book">'
+        f'<a href="book.html" data-book-place="menu"{active}>'
+        '<img class="nb-cover" src="book-cover-3d-strip.webp" alt="" width="34" height="38" loading="lazy">'
+        '<span class="nb-short">Book</span>'
+        f'<span class="nb-long"><span class="nb-title">{esc(cfg["title"])}</span>{label_html}</span>'
+        '</a></li>'
+    )
+
+
 def book_jsonld(cfg, st):
     data = {
         "@context": "https://schema.org",
@@ -194,6 +209,8 @@ def render_page(page, text, cfg, st):
     s = strip_html(cfg, st, page)
     text = replace_region(text, "<!-- BOOK-STRIP:START -->", "<!-- BOOK-STRIP:END -->",
                           ("\n" + s + "\n") if s else "\n", page)
+    text = replace_region(text, "<!-- BOOK-NAV:START -->", "<!-- BOOK-NAV:END -->",
+                          nav_html(cfg, st, page), page)
     text = re.sub(r'(<span data-book="order">)[^<]*(</span>)',
                   lambda m: m.group(1) + esc(st["retailerLabel"]) + m.group(2), text)
     text = re.sub(r'(<span data-book="date">)[^<]*(</span>)',
