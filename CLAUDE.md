@@ -133,7 +133,7 @@ Both `services.html` and `about.html` end with an `.assessment-cta` section link
 
 ### Backend (Google Apps Script)
 
-A single Google Apps Script endpoint handles all form submissions. Setup details are in `GOOGLE_SHEETS_SETUP.md`. The script uses `GmailApp.sendEmail()` with a Gmail alias (bill@dualign.io via Porkbun SMTP) for all outbound email. Google Sheet has three tabs: "Assessment Leads", "Contact Inquiries", "Tasks". Assessment submissions include a `sendCopy` flag — when checked, the user receives their results via email.
+A single Google Apps Script endpoint handles all form submissions. Setup details are in `GOOGLE_SHEETS_SETUP.md`. The script uses `GmailApp.sendEmail()` with a Gmail alias (bill@dualign.io via Porkbun SMTP) for all outbound email. Google Sheet has three tabs: "Assessment Leads", "Contact Inquiries", "Tasks". The results email's "Schedule a call" link (plain-text and HTML versions) points to https://meet.dualign.io/, the same destination as the contact page booking button (Apps Script Version 17, 2026-12-20). Assessment submissions include a `sendCopy` flag — when checked, the user receives their results via email.
 
 ### Branding
 
