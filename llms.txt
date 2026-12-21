@@ -25,7 +25,7 @@ For-profit companies between $5M and $500M in revenue navigating high-stakes tra
 
 The Executive Alignment Risk Scan is a free 5-minute assessment that measures leadership alignment across the two dimensions of Lead with Both, Heart and Head, and identifies whether an organization is in the High-Performance Zone, Friction Zone, or Fracture Zone.
 
-The AI Strategy Alignment Check (https://ai.dualign.io/readiness) is a check for executive teams. It compares how each executive sees the company's AI priorities, boundaries, owners and measures, so gaps show up before the board conversation. Visitors can print a board discussion guide and open a one-page template.
+The AI Strategy Alignment Check (https://ai.dualign.io/) is a check for executive teams. It compares how each executive sees the company's AI priorities, boundaries, owners and measures, so gaps show up before the board conversation. Visitors can print a board discussion guide and open a one-page template.
 
 <!-- book:start -->
 ## Book: Lead with Both
@@ -50,7 +50,7 @@ Lead with Both: Five Principles for Executives Who Refuse to Choose Between Peop
 - [Services](https://dualign.io/services.html)
 - [Lead with Both Framework](https://dualign.io/framework.html)
 - [Executive Alignment Risk Scan](https://dualign.io/framework.html#assessment)
-- [AI Strategy Alignment Check](https://ai.dualign.io/readiness)
+- [AI Strategy Alignment Check](https://ai.dualign.io/)
 - [Lead with Both (book)](https://dualign.io/book.html)
 - [Insights](https://dualign.io/insights.html)
 - [Contact](https://dualign.io/contact.html)

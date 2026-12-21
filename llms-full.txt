@@ -193,7 +193,7 @@ Available at: https://dualign.io/framework.html#assessment
 
 ## AI Strategy Alignment Check
 
-The AI Strategy Alignment Check (https://ai.dualign.io/readiness) is a check for executive teams. It compares how each executive sees the company's AI priorities, boundaries, owners and measures, so gaps show up before the board conversation. Visitors can print a board discussion guide and open a one-page template.
+The AI Strategy Alignment Check (https://ai.dualign.io/) is a check for executive teams. It compares how each executive sees the company's AI priorities, boundaries, owners and measures, so gaps show up before the board conversation. Visitors can print a board discussion guide and open a one-page template.
 
 ---
 
@@ -283,7 +283,7 @@ William J. Maggio publishes long-form essays on leadership, operating discipline
 - Services: https://dualign.io/services.html
 - Lead with Both Framework: https://dualign.io/framework.html
 - Executive Alignment Risk Scan: https://dualign.io/framework.html#assessment
-- AI Strategy Alignment Check: https://ai.dualign.io/readiness
+- AI Strategy Alignment Check: https://ai.dualign.io/
 - Lead with Both (book): https://dualign.io/book.html
 - Insights: https://dualign.io/insights.html
 - Contact: https://dualign.io/contact.html
